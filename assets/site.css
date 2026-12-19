@@ -1057,6 +1057,8 @@ ol {
 }
 
 .contact-mail {
+  display: inline-block;
+  padding: 6px 0 8px;
   font-family: var(--serif);
   font-size: clamp(1.55rem, 2.8vw, 2.2rem);
   line-height: 1.1;
@@ -1064,7 +1066,6 @@ ol {
   color: var(--ink);
   text-decoration: none;
   border-bottom: 1.5px solid var(--accent);
-  padding-bottom: 2px;
   overflow-wrap: anywhere;
   transition:
     color 0.25s var(--ease),
