@@ -3,3 +3,5 @@ Allow: /
 
 Sitemap: https://rudra-th.github.io/sitemap.xml
 Sitemap: https://rudra-th.github.io/Flit/sitemap.xml
+Sitemap: https://rudra-th.github.io/Lockin/sitemap.xml
+Sitemap: https://rudra-th.github.io/qr-generator/sitemap.xml
