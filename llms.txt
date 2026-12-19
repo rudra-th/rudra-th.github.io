@@ -1,6 +1,6 @@
 # Rudra Th (Rudra Thorat)
 
-> Local-first apps, study tools and browser experiments for the web, Android and Windows. 14 projects on GitHub — 12 live builds. No accounts, no clutter.
+> Local-first apps, study tools and browser experiments for the web, Android and Windows. 14 projects on GitHub — 12 live builds. Main builds first; no accounts, no clutter.
 
 ## Canonical pages
 
@@ -11,46 +11,51 @@
 
 ## About
 
-Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent developer who builds local-first apps and focused web experiments. All 14 projects are open source on GitHub. Most start without an account and several work offline. The personal hub is hand-written HTML and CSS with no JavaScript and no third-party requests.
+Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent developer who builds local-first apps and focused web experiments. All 14 projects are open source on GitHub. Most start without an account and several work offline. The personal hub is hand-written HTML, CSS and a small vanilla JavaScript layer for interaction, with no third-party requests.
 
-## Study & focus
+## Projects (main builds first)
 
-01. **Lockin** (JavaScript · PWA · Android) — A study clock that actually locks in: recurring schedule blocks, alarms, a wake-locked Study Mode, an honest slip log and a Chrome blocker.
-    - [Live](https://rudra-th.github.io/Lockin/) · [Source](https://github.com/rudra-th/Lockin)
-02. **JEE Arena** (TypeScript · React · Offline) — JEE mock tests in the real NTA interface — +4/−1 marking, locked sections, chapter drills and auto-saving drafts. 14,800+ real PYQs across 64 chapters.
-    - [Live](https://fluxjee.vercel.app/) · [Source](https://github.com/rudra-th/Flux-Jee)
-03. **JEE Vertex** (JavaScript · EdTech) — JEE Main and Advanced practice: chapter drills, a two-minute rapid-fire sprint, custom tests and full NTA-style mocks.
-    - [Live](https://jeevertex.netlify.app/) · [Source](https://github.com/rudra-th/Jee-Vertex)
-04. **JEE Focus Guard** (Chrome MV3 · JavaScript) — A Chrome extension that keeps distracting sites blocked until you answer a real JEE question — which then buys 1 to 20 minutes of access.
+01. **Flit** (Rust · Tauri · Android · v1.0.0) — Send files, folders and text straight between Windows, Android and the CLI over your local network — no account, no cloud, no cable. Pinned TLS 1.3 between devices on your Wi-Fi.
+    - Direct device-to-device transfer over local Wi-Fi; Windows, Android, macOS and Linux, with no account or cloud hop; Pinned TLS 1.3 between devices; version 1.0.0 is public
+    - [Open site](https://rudra-th.github.io/Flit/) · [Source](https://github.com/rudra-th/Flit)
+02. **Lockin** (JavaScript · PWA · Android) — A study clock that actually locks in: recurring schedule blocks, alarms, a wake-locked Study Mode, an honest slip log and a Chrome blocker.
+    - Recurring schedule blocks, alarms and a wake-locked Study Mode; An honest slip log that shows where focus breaks; Installable web app, Android build and a Chrome blocker
+    - [Live build](https://rudra-th.github.io/Lockin/) · [Source](https://github.com/rudra-th/Lockin)
+03. **JEE Arena** (TypeScript · React · Offline) — JEE mock tests in the real NTA interface — +4/−1 marking, locked sections, chapter drills and auto-saving drafts. 14,800+ real PYQs across 64 chapters.
+    - Full mocks in the NTA interface with +4/−1 marking and locked sections; 14,800+ real previous-year questions across 64 chapters; Chapter drills and auto-saving drafts that work offline
+    - [Live build](https://fluxjee.vercel.app/) · [Source](https://github.com/rudra-th/Flux-Jee)
+04. **QR Code It** (JavaScript · Android · Extension) — Scan or generate QR codes offline — Wi-Fi, vCard, email and SMS — as a web app, a signed Android APK and a Chrome extension.
+    - Scan and generate QR codes offline, with no upload step; Wi-Fi, vCard, email and SMS code formats built in; Ships as a web app, signed Android APK and Chrome extension
+    - [Live build](https://rudra-th.github.io/qr-generator/) · [Source](https://github.com/rudra-th/qr-generator)
+05. **WhatTheySee** (JavaScript · Privacy) — A passive privacy mirror: see the device, display and network signals any web page can collect, get an exposure score and six fixes.
+    - Shows the device, display and network signals a page can already read; Turns what it finds into an exposure score; Comes with six practical fixes you can apply right away
+    - [Live build](https://whattheysee.surge.sh/) · [Source](https://github.com/rudra-th/WhatTheySee)
+06. **Cadence** (JavaScript · PWA) — An offline-first day planner: paint your day on a 24-hour grid, then let the clock clear everything except the block you are in.
+    - Paint your day on a 24-hour schedule grid; The clock clears everything except the block you are in; Offline-first PWA that keeps working without a connection
+    - [Live build](https://cadenceapp.surge.sh/) · [Source](https://github.com/rudra-th/Cadence)
+07. **JEE Vertex** (JavaScript · EdTech) — JEE Main and Advanced practice: chapter drills, a two-minute rapid-fire sprint, custom tests and full NTA-style mocks.
+    - Practice for both JEE Main and JEE Advanced; Chapter drills and a two-minute rapid-fire sprint; Custom tests alongside full NTA-style mocks
+    - [Live build](https://jeevertex.netlify.app/) · [Source](https://github.com/rudra-th/Jee-Vertex)
+08. **JEE Focus Guard** (Chrome MV3 · JavaScript) — A Chrome extension that keeps distracting sites blocked until you answer a real JEE question — which then buys 1 to 20 minutes of access.
+    - Blocks distracting sites until you answer a real JEE question; A correct answer buys 1 to 20 minutes of access; Built as a Chrome Manifest V3 extension
     - [Source](https://github.com/rudra-th/JEE-Focus-Guard)
-05. **Cadence** (JavaScript · PWA) — An offline-first day planner: paint your day on a 24-hour grid, then let the clock clear everything except the block you are in.
-    - [Live](https://cadenceapp.surge.sh/) · [Source](https://github.com/rudra-th/Cadence)
-06. **Fluxxweb** (HTML · CSS · JavaScript) — A single-file focus timer with sprint, flow, deep, custom and stopwatch modes. Real timestamps keep it accurate through refreshes and background tabs.
-    - [Live](https://fluxxweb.surge.sh/) · [Source](https://github.com/rudra-th/fluxxweb)
-07. **Still** (JavaScript · PWA) — An offline meditation and breathing timer with wake-lock timing, an interval bell, guided breathing cycles and a local insights dashboard.
-    - [Live](https://stillapp.surge.sh/) · [Source](https://github.com/rudra-th/flux-meditate)
-08. **KeyTap** (JavaScript · PWA) — CPS sprints, typing tests and reaction-time runs in one offline PWA, with a per-key heatmap and history kept on your device.
-    - [Live](https://speedtaps.surge.sh/) · [Source](https://github.com/rudra-th/KeyTap)
-
-## Transfer & privacy
-
-09. **Flit** (Rust · Tauri · Android · v1.0.0) — Send files, folders and text straight between Windows, Android and the CLI over your local network — no account, no cloud, no cable. Pinned TLS 1.3 between devices on your Wi-Fi.
-    - [Site](https://rudra-th.github.io/Flit/) · [Source](https://github.com/rudra-th/Flit)
-10. **WhatTheySee** (JavaScript · Privacy) — A passive privacy mirror: see the device, display and network signals any web page can collect, get an exposure score and six fixes.
-    - [Live](https://whattheysee.surge.sh/) · [Source](https://github.com/rudra-th/WhatTheySee)
-11. **EncodeIt** (JavaScript · React) — Messages only the two of you can read: an enhanced Vigenère cipher under a shared key, encoded and decoded entirely in the browser.
-    - [Live](https://encodeit.surge.sh/) · [Source](https://github.com/rudra-th/encodeit)
-12. **QR Code It** (JavaScript · Android · Extension) — Scan or generate QR codes offline — Wi-Fi, vCard, email and SMS — as a web app, a signed Android APK and a Chrome extension.
-    - [Live](https://rudra-th.github.io/qr-generator/) · [Source](https://github.com/rudra-th/qr-generator)
-
-## Media & tools
-
+09. **Fluxxweb** (HTML · CSS · JavaScript) — A single-file focus timer with sprint, flow, deep, custom and stopwatch modes. Real timestamps keep it accurate through refreshes and background tabs.
+    - Sprint, flow, deep, custom and stopwatch modes; Single-file build — one HTML file to open or host; Real timestamps keep time accurate through refresh and background tabs
+    - [Live build](https://fluxxweb.surge.sh/) · [Source](https://github.com/rudra-th/fluxxweb)
+10. **Still** (JavaScript · PWA) — An offline meditation and breathing timer with wake-lock timing, an interval bell, guided breathing cycles and a local insights dashboard.
+    - Offline meditation timer with wake-lock timing; Interval bells and guided breathing cycles; Local insights dashboard kept on your device
+    - [Live build](https://stillapp.surge.sh/) · [Source](https://github.com/rudra-th/flux-meditate)
+11. **KeyTap** (JavaScript · PWA) — CPS sprints, typing tests and reaction-time runs in one offline PWA, with a per-key heatmap and history kept on your device.
+    - CPS sprints, typing tests and reaction-time runs in one place; A per-key heatmap shows where your taps land; Offline PWA with history stored on your device
+    - [Live build](https://speedtaps.surge.sh/) · [Source](https://github.com/rudra-th/KeyTap)
+12. **EncodeIt** (JavaScript · React) — Messages only the two of you can read: an enhanced Vigenère cipher under a shared key, encoded and decoded entirely in the browser.
+    - An enhanced Vigenère cipher keyed by a shared secret; Encode and decode entirely in the browser; Nothing is sent to a server
+    - [Live build](https://encodeit.surge.sh/) · [Source](https://github.com/rudra-th/encodeit)
 13. **Gandhify** (TypeScript · Web Worker) — Recolours any photo into Mahatma Gandhi with a genetic morphing solver running on a Web Worker. Nothing is uploaded; export PNG or GIF.
-    - [Live](https://gandhify.surge.sh/) · [Source](https://github.com/rudra-th/Gandhify)
-
-## Play & experiments
-
+    - Recolours a photo into Mahatma Gandhi with a genetic morphing solver; The solver runs in a Web Worker, so the page stays responsive; Nothing is uploaded; export the result as PNG or GIF
+    - [Live build](https://gandhify.surge.sh/) · [Source](https://github.com/rudra-th/Gandhify)
 14. **Ombra** (TypeScript · Chrome extension) — A quieter new-tab extension for Chromium with bundled film-like scenes, cinematic scroll stories and offline ambience.
+    - A calmer new-tab page for Chromium browsers; Bundled film-like scenes with cinematic scroll stories; Offline ambience included with the extension
     - [Source](https://github.com/rudra-th/Ombra)
 
 ## Stack

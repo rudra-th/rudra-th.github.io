@@ -1,21 +1,23 @@
 # rudra-th.github.io
 
-Source for **[rudra-th.github.io](https://rudra-th.github.io/)** — the personal index of Rudra Th (Rudra Thorat): 14 projects in four chapters, plus a toolkit, about and contact.
+Source for **[rudra-th.github.io](https://rudra-th.github.io/)** — the personal index of Rudra Th (Rudra Thorat): 14 public projects in one flat list, main builds first, plus a toolkit, about and contact.
 
-Hand-written HTML and CSS, self-hosted fonts, no build step, no JavaScript, no third-party requests.
+Hand-written HTML and CSS, self-hosted fonts, no framework, no build step, and a small vanilla JavaScript layer for feedback and scroll state. No third-party requests.
 
 ## Structure
 
-- `index.html` — the single page: sticky header, editorial hero, scrolling project ticker, four-chapter index of all 14 projects, toolkit band, about, colophon and footer. Includes meta/Open Graph/Twitter tags, a Google Search Console verification placeholder comment and JSON-LD (`WebSite`, `ProfilePage`, `Person`, `ItemList` with 14 entries).
-  - Every project has public source on GitHub and shows a **Source** link alongside **Live** where a live demo exists (12 of 14).
-- `assets/site.css` — all styling and responsive breakpoints. No framework, no JS.
-- `assets/fonts/` — Instrument Serif (regular + italic), Instrument Sans and Geist Mono (variable WOFF2, self-hosted, licences included).
-- `assets/projects/*.webp` — real screenshots folded behind each entry's **Show screen** toggle (12 projects).
-- `assets/flit-desktop.webp`, `assets/flit-android.webp` — Flit 1.0.0 desktop and Android stills, shown side by side inside the folded Flit preview.
-- `favicon.svg`, `og.png` — brand mark and 1200×630 share card.
+- `index.html` — the single page: sticky header with a thin scroll-progress hairline, typographic hero with Flit's desktop and Android screenshots, flat index of all 14 projects (the six main builds first: Flit, Lockin, JEE Arena, QR Code It, WhatTheySee, Cadence), toolkit band, about, colophon and footer. Includes meta/Open Graph/Twitter tags, a Google Search Console verification tag, a Bing Webmaster Tools placeholder comment and JSON-LD (`WebSite`, `ProfilePage`, `Person`, `ItemList` with 14 entries).
+  - Every project has public source on GitHub and shows a **Source** link alongside **Live build** where a live build exists (12 of 14).
+  - Each card shows its real screenshot (or a quiet typographic plate for the two source-only projects), a kicker, three grounded highlights, platform, stack, a status marker and action buttons. JEE Focus Guard and Ombra are source-only and have no live link.
+- `assets/site.css` — all styling and motion: near-black neutral ground, warm ivory type, hairline borders, responsive breakpoints at 1024/900/860/720/560/380px, fine-pointer hover effects, a one-time hero entrance and a `prefers-reduced-motion` fallback.
+- `assets/site.js` — progressive enhancement only: header scrolled state, scroll-progress hairline, active nav link and the copy-email confirmation. Content stays visible and usable without JavaScript.
+- `assets/fonts/` — Instrument Sans and Geist Mono (variable WOFF2, self-hosted, licences included).
+- `assets/flit-desktop.webp`, `assets/flit-android.webp` — Flit 1.0.0 desktop and Android stills, shown in the hero.
+- `assets/projects/*.webp` — real project screenshots (12 of 14 project cards). The 720×615 captures (Lockin, QR Code It) contain-fit inside the uniform 16:10 media frame.
+- `favicon.svg`, `og.png` — monogram mark and 1200×630 share card in the same neutral palette.
 - `robots.txt`, `sitemap.xml`, `llms.txt` — crawler and AI-readable discovery files.
 
-No screenshot is visible on load: `<details>` toggles keep the page text-first, and all preview images are `loading="lazy"`.
+The page loads no external images, fonts, scripts or trackers, and project screenshots are `loading="lazy"`.
 
 ## Deploy
 
@@ -38,12 +40,11 @@ For Bing Webmaster Tools, either import from Google Search Console or add the si
 
 `index.html` is static; there is no generator to run. To add or change a project, edit:
 
-1. The entry in the correct chapter (`Study & focus`, `Transfer & privacy`, `Media & tools`, `Play & experiments`) and its chapter count in the chapter label.
-2. The scrolling ticker names if needed.
-3. The `<dl class="facts">` totals, the index note, the colophon snapshot and `sitemap.xml` `lastmod`.
-4. The `ItemList` JSON-LD block: a project with a live URL is a `SoftwareApplication` with `url` and `codeRepository`; a source-only project has `codeRepository` with no `url`. Only list public repositories.
-5. `llms.txt` so the plain-text index matches.
+1. Its `<article class="project-card">` in the flat list, keeping the main six builds first and the secondary builds after them.
+2. The status counts and colophon snapshot (`14` projects, `12` live builds), the index note and `sitemap.xml` `lastmod`.
+3. The `ItemList` JSON-LD block, keeping `position` values in the same order: a project with a live URL is a `SoftwareApplication` with `url` and `codeRepository`; a source-only project is a `SoftwareSourceCode` with `codeRepository` and no `url`. Only list public repositories.
+4. `llms.txt` so the plain-text flat list matches.
 
-Screenshots are 720×450 WebP captures (16:10); the two wide captures (Lockin, QR Code It) are 720×615. Flit stills come from the latest `docs/store/desktop-*.png` and `android-*.png` in the Flit repository.
+Screenshots are 720×450 WebP captures (16:10); the two tall captures (Lockin, QR Code It) are 720×615 and use the `is-tall` contain fit. Flit stills come from the latest `docs/store/desktop-*.png` and `android-*.png` in the Flit repository. Keep new screenshots dark or neutral where possible so they sit calmly against the page.
 
-To refresh `og.png`, render a 1200×630 browser viewport from a temporary HTML source using the same fonts, and save it over `og.png`.
+To refresh `og.png`, render a 1200×630 browser viewport from a temporary HTML source using the same fonts and palette, and save it over `og.png`.
