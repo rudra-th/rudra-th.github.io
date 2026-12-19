@@ -1,6 +1,6 @@
 # Rudra Th (Rudra Thorat)
 
-> Local-first apps and open-source tools for the web, Android and Windows. 22 public projects, 17 live builds. No accounts, no clutter.
+> Local-first apps, study tools and browser experiments for the web, Android and Windows. 22 projects — 14 with public source, 17 live builds. No accounts, no clutter.
 
 ## Canonical pages
 
@@ -11,7 +11,7 @@
 
 ## About
 
-Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent developer who builds local-first apps and focused web experiments. Most projects are public on GitHub and most start without an account; several work offline. The personal hub is hand-written HTML and CSS with no JavaScript and no third-party requests.
+Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent developer who builds local-first apps and focused web experiments. 14 of the 22 projects have public source on GitHub; the rest are private for now. Most start without an account and several work offline. The personal hub is hand-written HTML and CSS with no JavaScript and no third-party requests.
 
 ## Study & focus
 
@@ -37,7 +37,7 @@ Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent develop
 09. **Flit** (Rust · Tauri · Android · v1.0.0) — Send files, folders and text straight between Windows, Android and the CLI over your local network — no account, no cloud, no cable. Pinned TLS 1.3 between devices on your Wi-Fi.
     - [Site](https://rudra-th.github.io/Flit/) · [Source](https://github.com/rudra-th/Flit)
 10. **AirFlux** (JavaScript · WebRTC) — Browser-to-browser file and text transfer over WebRTC. Pair with a 4-digit code or a QR scan; chunks are SHA-256 verified.
-    - [Live](https://airflux.surge.sh/) · [Source](https://github.com/rudra-th/AirFlux)
+    - [Live](https://airflux.surge.sh/) · Source private for now
 11. **WhatTheySee** (JavaScript · Privacy) — A passive privacy mirror: see the device, display and network signals any web page can collect, get an exposure score and six fixes.
     - [Live](https://whattheysee.surge.sh/) · [Source](https://github.com/rudra-th/WhatTheySee)
 12. **EncodeIt** (JavaScript · React) — Messages only the two of you can read: an enhanced Vigenère cipher under a shared key, encoded and decoded entirely in the browser.
@@ -48,11 +48,11 @@ Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent develop
 ## Media & tools
 
 14. **StreamVault** (Kotlin · Web) — A movie, TV and anime hub with embedded playback, a watchlist, continue-watching and live TV channels.
-    - [Live](https://streambank.surge.sh/) · [Source](https://github.com/rudra-th/StreamVault)
+    - [Live](https://streambank.surge.sh/) · Source private for now
 15. **MusicVault** (TypeScript · PWA) — An ad-free music streaming PWA with merged search, a 5-band equalizer, radio and downloads.
-    - [Live](https://musicdl.netlify.app/) · [Source](https://github.com/rudra-th/MusicVault)
+    - [Live](https://musicdl.netlify.app/) · Source private for now
 16. **Work Bench** (HTML · CSS · JavaScript) — A 100% client-side file utility suite: resize, compress and convert files in the browser with zero uploads and zero tracking.
-    - [Live](https://workbench-tools.surge.sh/) · [Source](https://github.com/rudra-th/work-bench)
+    - [Live](https://workbench-tools.surge.sh/) · Source private for now
 17. **Gandhify** (TypeScript · Web Worker) — Recolours any photo into Mahatma Gandhi with a genetic morphing solver running on a Web Worker. Nothing is uploaded; export PNG or GIF.
     - [Live](https://gandhify.surge.sh/) · [Source](https://github.com/rudra-th/Gandhify)
 
@@ -61,13 +61,13 @@ Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent develop
 18. **Ombra** (TypeScript · Chrome extension) — A quieter new-tab extension for Chromium with bundled film-like scenes, cinematic scroll stories and offline ambience.
     - [Source](https://github.com/rudra-th/Ombra)
 19. **Brain Rot Tracker** (JavaScript · Android · Extension) — An Android app and Chrome extension that tracks Reels, Shorts and TikTok scrolling, with a decaying brain overlay.
-    - [Source](https://github.com/rudra-th/brain-rot-tracker)
+    - Source private for now
 20. **Love Calculator** (PHP · Web) — A deliberately fake love calculator: two names in, a percentage out. One PHP page, no accounts and nothing kept.
-    - [Live](https://lovecalc.tiiny.io/) · [Source](https://github.com/rudra-th/lovecalc)
-21. **ai-trader** (Python · Experiment) — An early Python experiment — the repository does not carry a description yet, so open it and take a look.
-    - [Source](https://github.com/rudra-th/ai-trader)
-22. **car-game** (HTML · Experiment) — A small browser experiment — the repository does not carry a description yet, so open it and take a look.
-    - [Source](https://github.com/rudra-th/car-game)
+    - [Live](https://lovecalc.tiiny.io/) · Source private for now
+21. **ai-trader** (Python · Experiment) — An early Python experiment — the repository is private for now and carries no description yet.
+    - Source private for now
+22. **car-game** (HTML · Experiment) — A small browser experiment — the repository is private for now and carries no description yet.
+    - Source private for now
 
 ## Stack
 
