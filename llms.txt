@@ -16,7 +16,7 @@ Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent develop
 ## Study & focus
 
 01. **Lockin** (JavaScript · PWA · Android) — A study clock that actually locks in: recurring schedule blocks, alarms, a wake-locked Study Mode, an honest slip log and a Chrome blocker.
-    - [Live](https://lockin.surge.sh/) · [Source](https://github.com/rudra-th/Lockin)
+    - [Live](https://rudra-th.github.io/Lockin/) · [Source](https://github.com/rudra-th/Lockin)
 02. **JEE Arena** (TypeScript · React · Offline) — JEE mock tests in the real NTA interface — +4/−1 marking, locked sections, chapter drills and auto-saving drafts. 14,800+ real PYQs across 64 chapters.
     - [Live](https://fluxjee.vercel.app/) · [Source](https://github.com/rudra-th/Flux-Jee)
 03. **JEE Vertex** (JavaScript · EdTech) — JEE Main and Advanced practice: chapter drills, a two-minute rapid-fire sprint, custom tests and full NTA-style mocks.
@@ -41,7 +41,7 @@ Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent develop
 11. **EncodeIt** (JavaScript · React) — Messages only the two of you can read: an enhanced Vigenère cipher under a shared key, encoded and decoded entirely in the browser.
     - [Live](https://encodeit.surge.sh/) · [Source](https://github.com/rudra-th/encodeit)
 12. **QR Code It** (JavaScript · Android · Extension) — Scan or generate QR codes offline — Wi-Fi, vCard, email and SMS — as a web app, a signed Android APK and a Chrome extension.
-    - [Live](https://qrcodeit.surge.sh/) · [Source](https://github.com/rudra-th/qr-generator)
+    - [Live](https://rudra-th.github.io/qr-generator/) · [Source](https://github.com/rudra-th/qr-generator)
 
 ## Media & tools
 
