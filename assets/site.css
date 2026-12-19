@@ -680,11 +680,6 @@ ol {
   text-decoration-color: var(--ink);
 }
 
-.entry-link.is-private {
-  color: var(--ink-3);
-  cursor: default;
-}
-
 /* Folded-away screenshots */
 
 .peek {
@@ -846,10 +841,6 @@ ol {
 
   .entry:hover .entry-link.source:hover {
     text-decoration-color: var(--paper);
-  }
-
-  .entry:hover .entry-link.is-private {
-    color: rgba(243, 238, 227, 0.55);
   }
 
   .entry:hover .peek summary {

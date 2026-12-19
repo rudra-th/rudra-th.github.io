@@ -1,14 +1,13 @@
 # rudra-th.github.io
 
-Source for **[rudra-th.github.io](https://rudra-th.github.io/)** — the personal index of Rudra Th (Rudra Thorat): 22 projects in four chapters, plus a toolbelt, about and contact.
+Source for **[rudra-th.github.io](https://rudra-th.github.io/)** — the personal index of Rudra Th (Rudra Thorat): 14 projects in four chapters, plus a toolkit, about and contact.
 
 Hand-written HTML and CSS, self-hosted fonts, no build step, no JavaScript, no third-party requests.
 
 ## Structure
 
-- `index.html` — the single page: sticky header, editorial hero, scrolling project ticker, four-chapter index of all 22 projects, toolkit band, about, colophon and footer. Includes meta/Open Graph/Twitter tags, a Google Search Console verification placeholder comment and JSON-LD (`WebSite`, `ProfilePage`, `Person`, `ItemList` with 22 entries).
-  - 14 projects have public source and show a **Source** link; on the 3 public repos with no live demo it is the only link.
-  - 8 projects are private for now. The 5 that have a public live demo show **Live** plus a non-clickable “Source private” label; the other 3 show “Source private” only. No private repository URLs appear in the page, `llms.txt` or JSON-LD.
+- `index.html` — the single page: sticky header, editorial hero, scrolling project ticker, four-chapter index of all 14 projects, toolkit band, about, colophon and footer. Includes meta/Open Graph/Twitter tags, a Google Search Console verification placeholder comment and JSON-LD (`WebSite`, `ProfilePage`, `Person`, `ItemList` with 14 entries).
+  - Every project has public source on GitHub and shows a **Source** link alongside **Live** where a live demo exists (12 of 14).
 - `assets/site.css` — all styling and responsive breakpoints. No framework, no JS.
 - `assets/fonts/` — Instrument Serif (regular + italic), Instrument Sans and Geist Mono (variable WOFF2, self-hosted, licences included).
 - `assets/projects/*.webp` — real screenshots folded behind each entry's **Show screen** toggle (12 projects).
@@ -42,9 +41,8 @@ For Bing Webmaster Tools, either import from Google Search Console or add the si
 1. The entry in the correct chapter (`Study & focus`, `Transfer & privacy`, `Media & tools`, `Play & experiments`) and its chapter count in the chapter label.
 2. The scrolling ticker names if needed.
 3. The `<dl class="facts">` totals, the index note, the colophon snapshot and `sitemap.xml` `lastmod`.
-4. The `ItemList` JSON-LD block: a public repo with a live URL is a `SoftwareApplication` with `url` and `codeRepository`; a public repo with no live URL is a `SoftwareSourceCode`; a private project with a live URL is a `SoftwareApplication` with `url` but no `codeRepository`; a private experiment with no live URL is a `CreativeWork`. Never add private repository URLs.
-   - Source links in the entry markup mirror the same rule: private projects get `<span class="entry-link is-private">Source private</span>` instead of an `<a>`.
-5. `llms.txt` so the plain-text index matches — it also says “Source private for now” and never links private repos.
+4. The `ItemList` JSON-LD block: a project with a live URL is a `SoftwareApplication` with `url` and `codeRepository`; a source-only project has `codeRepository` with no `url`. Only list public repositories.
+5. `llms.txt` so the plain-text index matches.
 
 Screenshots are 720×450 WebP captures (16:10); the two wide captures (Lockin, QR Code It) are 720×615. Flit stills come from the latest `docs/store/desktop-*.png` and `android-*.png` in the Flit repository.
 
