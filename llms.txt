@@ -18,8 +18,8 @@ Rudra Th is the online name of Rudra Thorat (`rudra-th`), an independent develop
 01. **Flit** (Rust · Tauri · Android · v1.0.0) — Send files, folders and text straight between Windows, Android and the CLI over your local network — no account, no cloud, no cable. Pinned TLS 1.3 between devices on your Wi-Fi.
     - Direct device-to-device transfer over local Wi-Fi; Windows, Android, macOS and Linux, with no account or cloud hop; Pinned TLS 1.3 between devices; version 1.0.0 is public
     - [Open site](https://rudra-th.github.io/Flit/) · [Source](https://github.com/rudra-th/Flit)
-02. **Lockin** (JavaScript · PWA · Android) — A study clock that actually locks in: recurring schedule blocks, alarms, a wake-locked Study Mode, an honest slip log and a Chrome blocker.
-    - Recurring schedule blocks, alarms and a wake-locked Study Mode; An honest slip log that shows where focus breaks; Installable web app, Android build and a Chrome blocker
+02. **Lockin** (JavaScript · PWA · Android) — A study-first focus app: recurring plan blocks, a wake-locked Focus session, a daily target built from real minutes, and optional Plan with AI using your own key.
+    - Recurring plan blocks, wake-locked Focus sessions and an honest daily target; Plan with AI drafts only what you asked, bring your own key; Web app, Android APK and Chrome extension, no account or analytics
     - [Live build](https://rudra-th.github.io/Lockin/) · [Source](https://github.com/rudra-th/Lockin)
 03. **JEE Arena** (TypeScript · React · Offline) — JEE mock tests in the real NTA interface — +4/−1 marking, locked sections, chapter drills and auto-saving drafts. 14,800+ real PYQs across 64 chapters.
     - Full mocks in the NTA interface with +4/−1 marking and locked sections; 14,800+ real previous-year questions across 64 chapters; Chapter drills and auto-saving drafts that work offline
